@@ -26,3 +26,11 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/AryBorenszweig_Crystal.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/AryBorenszweig_Crystal.png" width="310" alt="Ary Borenszweig — Crystal"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JuanWajnerman_Crystal.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JuanWajnerman_Crystal.png" width="310" alt="Juan Wajnerman — Crystal"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/BrianCardiff_Crystal.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/BrianCardiff_Crystal.png" width="310" alt="Brian Cardiff — Crystal"></a>
+<!-- /polyglot-cards -->
